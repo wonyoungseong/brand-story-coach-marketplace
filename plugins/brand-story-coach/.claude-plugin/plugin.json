@@ -1,0 +1,7 @@
+{
+  "name": "brand-story-coach",
+  "version": "1.0.0",
+  "description": "StoryBrand 7요소 기반 브랜드 스토리 설계 코치. 고객 대상 메시지(웹사이트·킬링한줄·리드마그넷·이메일·증언·추천)를 단계별로 함께 설계. 원본 전수검수 27결함 처리·14챕터 통과.",
+  "author": { "name": "Wonyoung Sung" },
+  "keywords": ["storybrand", "브랜드각본", "킬링한줄", "marketing", "copywriting", "brand-messaging"]
+}

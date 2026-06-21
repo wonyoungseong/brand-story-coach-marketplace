@@ -1,0 +1,15 @@
+{
+  "name": "brand-story-coach-marketplace",
+  "owner": {
+    "name": "Wonyoung Sung",
+    "url": "https://github.com/wonyoungseong"
+  },
+  "plugins": [
+    {
+      "name": "brand-story-coach",
+      "source": "./plugins/brand-story-coach",
+      "description": "StoryBrand(무기가 되는 스토리) 7요소 기반 브랜드 메시지 설계 코치. 단계별 질문으로 캐릭터·문제·악당·가이드·계획·CTA·실패·성공을 함께 잡고 킬링한줄/리드마그넷/이메일/증언/추천까지 작성.",
+      "category": "marketing"
+    }
+  ]
+}
